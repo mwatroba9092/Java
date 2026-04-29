@@ -1,0 +1,668 @@
+2026.04.29 16:55:58 INFO  Started: Metals version 1.6.7 in folders '/home/mwatroba/Studia_New/Java' for client Visual Studio Code 1.99.3.[0m
+2026.04.29 16:55:58 INFO  Memory monitor started[0m
+2026.04.29 16:55:58 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.[0m
+2026.04.29 16:55:58 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/tests/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:55:59 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/tests/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:56:20 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/tests/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:56:33 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/tests/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:56:33 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/tests/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:56:33 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:56:33 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:56:33 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:56:33 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java[0m
+2026.04.29 16:56:34 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:56:55 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:56:55 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+kwi 29, 2026 4:56:55 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 24
+2026.04.29 16:58:10 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:58:10 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:58:10 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:58:11 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:20 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:21 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:23 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:23 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:23 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:24 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:24 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:24 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:24 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:24 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:25 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:24 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:24 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:25 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:24 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:25 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:26 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java[0m
+2026.04.29 16:59:26 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:26 INFO  Created report: Optional[file:///home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java][0m
+2026.04.29 16:59:26 WARN  Running javac-semanticdb failed for file:///home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Output:
+[0m
+2026.04.29 16:59:26 INFO  QDox parse error in file:///home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java (full report at: "/home/mwatroba/Studia_New/Java/.metals/.reports/metals-full/2026-04-29/r_qdox-error_16-59-26-378.md")[0m
+2026.04.29 16:59:27 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:27 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:27 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:27 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:27 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:27 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:27 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:28 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:28 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:28 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:28 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:28 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:29 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java[0m
+2026.04.29 16:59:29 INFO  QDox parse error in file:///home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java (full report at: "/home/mwatroba/Studia_New/Java/.metals/.reports/metals-full/2026-04-29/r_qdox-error_16-59-26-378.md")[0m
+2026.04.29 16:59:29 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:29 WARN  Running javac-semanticdb failed for file:///home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Output:
+[0m
+2026.04.29 16:59:29 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:29 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:29 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:30 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:29 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:30 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java[0m
+2026.04.29 16:59:30 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:30 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Main.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:31 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:32 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:31 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:33 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:33 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:33 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:35 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:35 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:35 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:36 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:36 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:36 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:36 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:36 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:37 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:37 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:37 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:38 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java[0m
+2026.04.29 16:59:37 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:39 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:39 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:39 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:39 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:39 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:40 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java[0m
+2026.04.29 16:59:40 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:41 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:41 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:41 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:40 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:41 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:42 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java[0m
+2026.04.29 16:59:42 INFO  Created report: Optional[file:///home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java][0m
+2026.04.29 16:59:42 INFO  QDox parse error in file:///home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java (full report at: "/home/mwatroba/Studia_New/Java/.metals/.reports/metals-full/2026-04-29/r_qdox-error_16-59-42-045.md")[0m
+2026.04.29 16:59:42 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:42 WARN  Running javac-semanticdb failed for file:///home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Output:
+[0m
+2026.04.29 16:59:42 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:42 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:42 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:42 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:43 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:44 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:44 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:44 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:44 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:44 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:44 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:44 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:44 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:44 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:44 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:45 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:45 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:45 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:45 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:45 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:45 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:45 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:45 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:46 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:47 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java[0m
+2026.04.29 16:59:47 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:46 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:46 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:46 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:47 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:46 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:46 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:47 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:47 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:47 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:48 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java[0m
+2026.04.29 16:59:48 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:49 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:50 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/AddOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:52 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/DivideOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:52 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/DivideOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:52 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/DivideOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:54 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/DivideOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:54 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/DivideOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:54 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/DivideOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:55 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/DivideOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:55 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/DivideOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:55 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/DivideOperation.java[0m
+2026.04.29 16:59:56 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/DivideOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:55 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/MultiplyOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:56 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/MultiplyOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:57 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/MultiplyOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:57 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/MultiplyOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:58 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/MultiplyOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:58 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/MultiplyOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:58 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/MultiplyOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:58 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/MultiplyOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:58 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/MultiplyOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:59 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/MultiplyOperation.java[0m
+2026.04.29 16:59:59 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/MultiplyOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:59 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Operation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:58 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Operation.java. Using fallback presentation compiler.[0m
+2026.04.29 16:59:59 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Operation.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:00 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Operation.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:00 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Operation.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:00 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Operation.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:00 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Operation.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:01 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Operation.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:02 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Operation.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:02 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Operation.java[0m
+2026.04.29 17:00:02 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Operation.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:21 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/RpnCalculator.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:21 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/RpnCalculator.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:21 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/RpnCalculator.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:21 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/RpnCalculator.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:23 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/RpnCalculator.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:23 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/RpnCalculator.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:23 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/RpnCalculator.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:24 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/RpnCalculator.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:24 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/RpnCalculator.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:24 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/RpnCalculator.java[0m
+2026.04.29 17:00:24 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/RpnCalculator.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:24 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Stack.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:25 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Stack.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:25 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Stack.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:27 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Stack.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:27 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Stack.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:27 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Stack.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:27 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Stack.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:27 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Stack.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:28 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Stack.java[0m
+2026.04.29 17:00:27 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Stack.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:28 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/SubtractOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:27 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/SubtractOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:28 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/SubtractOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:29 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/SubtractOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:29 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/SubtractOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:29 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/SubtractOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:30 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/SubtractOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:31 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/SubtractOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:31 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/SubtractOperation.java[0m
+2026.04.29 17:00:31 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/SubtractOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:31 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/SubtractOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:31 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/SubtractOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:33 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/SubtractOperation.java[0m
+2026.04.29 17:00:33 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/SubtractOperation.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:33 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Sum3Operation.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:33 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Sum3Operation.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:33 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Sum3Operation.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:34 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Sum3Operation.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:34 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Sum3Operation.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:34 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Sum3Operation.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:35 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Sum3Operation.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:34 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Sum3Operation.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:35 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Sum3Operation.java[0m
+2026.04.29 17:00:36 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Sum3Operation.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:36 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/main/java/com/org/Sum3Operation.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:39 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:40 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:39 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:39 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:41 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:41 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:41 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:42 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:41 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:42 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java[0m
+2026.04.29 17:00:42 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:43 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/StackTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:43 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/StackTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:43 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/StackTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:43 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/StackTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:44 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/StackTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:44 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/StackTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:44 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/StackTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:45 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/StackTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:44 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/StackTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:45 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/StackTest.java[0m
+2026.04.29 17:00:45 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/StackTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:46 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java[0m
+2026.04.29 17:00:46 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:46 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:46 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:46 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:46 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:48 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:49 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:50 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:49 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:50 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:51 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:51 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:51 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:52 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:53 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java[0m
+2026.04.29 17:00:53 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:54 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:54 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:54 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:56 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:56 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:57 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:59 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:59 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:59 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:00:59 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:04 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:04 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:04 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:04 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:05 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:05 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:05 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:05 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:05 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:05 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:05 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:05 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:05 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:06 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:06 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:06 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:07 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java[0m
+2026.04.29 17:01:06 INFO  Created report: Optional[file:///home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java][0m
+2026.04.29 17:01:07 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:06 INFO  QDox parse error in file:///home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java (full report at: "/home/mwatroba/Studia_New/Java/.metals/.reports/metals-full/2026-04-29/r_qdox-error_17-01-07-103.md")[0m
+2026.04.29 17:01:07 WARN  Running javac-semanticdb failed for file:///home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Output:
+[0m
+2026.04.29 17:01:07 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:09 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:12 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:12 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:12 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:13 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java[0m
+2026.04.29 17:01:13 INFO  QDox parse error in file:///home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java (full report at: "/home/mwatroba/Studia_New/Java/.metals/.reports/metals-full/2026-04-29/r_qdox-error_17-01-07-103.md")[0m
+2026.04.29 17:01:13 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:12 WARN  Running javac-semanticdb failed for file:///home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Output:
+[0m
+2026.04.29 17:01:13 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:13 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:13 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:17 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:19 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:19 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:19 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:19 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+kwi 29, 2026 5:01:20 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.04.29 17:01:20 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:20 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.[0m
+2026.04.29 17:01:20 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:27 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java[0m
+2026.04.29 17:01:27 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:29 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:29 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:29 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:30 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:30 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java[0m
+2026.04.29 17:01:30 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:30 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:30 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:30 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:35 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java[0m
+2026.04.29 17:01:35 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:35 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:35 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:35 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:35 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:35 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:01:58 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:00 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:00 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:00 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:00 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:01 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:03 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:03 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:03 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:03 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:03 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:03 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:03 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:03 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:04 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:04 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:04 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:04 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:04 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:04 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:05 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:05 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:06 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java[0m
+2026.04.29 17:02:06 INFO  QDox parse error in file:///home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java (full report at: "/home/mwatroba/Studia_New/Java/.metals/.reports/metals-full/2026-04-29/r_qdox-error_17-01-07-103.md")[0m
+2026.04.29 17:02:06 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:06 WARN  Running javac-semanticdb failed for file:///home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Output:
+[0m
+2026.04.29 17:02:07 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:28 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:28 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:33 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:33 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:33 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:33 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:33 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:33 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:34 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:34 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:34 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:34 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:34 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:34 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java[0m
+2026.04.29 17:02:34 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:36 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:36 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:36 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:41 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:41 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:47 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:02:59 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:03:00 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:03:33 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:03:34 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:03:34 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:03:51 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java[0m
+2026.04.29 17:03:51 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:03:52 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:03:52 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:03:52 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:03:53 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:03:53 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:03:53 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:03:54 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:03:53 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:03:53 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:03:53 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:03:54 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:03:53 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:03:53 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:03:55 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:03:55 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:03:55 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:03:55 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:03:55 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:03:55 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:03:55 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:03:56 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:03:56 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:03:57 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java[0m
+2026.04.29 17:03:57 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:03:57 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:00 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:06 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java[0m
+2026.04.29 17:04:06 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:07 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:07 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:07 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:07 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:07 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:08 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java[0m
+2026.04.29 17:04:08 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:08 WARN  Running javac-semanticdb failed for file:///home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Output:
+[0m
+2026.04.29 17:04:08 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:08 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:08 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:08 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:09 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java[0m
+2026.04.29 17:04:09 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:10 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:13 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:13 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:13 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:13 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:13 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:14 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java[0m
+2026.04.29 17:04:13 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:15 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:15 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:18 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:18 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:20 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:20 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:21 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:21 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:21 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:21 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:21 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:22 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java[0m
+2026.04.29 17:04:22 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:23 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:24 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:25 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:26 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java[0m
+2026.04.29 17:04:26 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:25 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:25 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:26 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:54 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:54 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:56 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:57 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:04:57 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:03 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:03 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:04 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:04 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:06 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:06 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:06 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java[0m
+2026.04.29 17:05:06 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:06 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:07 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:07 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:07 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:07 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:07 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:08 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:07 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:08 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:08 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:08 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:08 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:08 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:08 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:08 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:09 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:09 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java[0m
+2026.04.29 17:05:08 INFO  QDox parse error in file:///home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java (full report at: "/home/mwatroba/Studia_New/Java/.metals/.reports/metals-full/2026-04-29/r_qdox-error_17-01-07-103.md")[0m
+2026.04.29 17:05:09 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:09 WARN  Running javac-semanticdb failed for file:///home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Output:
+[0m
+2026.04.29 17:05:10 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:10 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:10 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:10 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:11 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:10 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:10 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:11 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:10 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:12 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:12 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:12 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:12 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:12 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:12 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:12 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:13 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:13 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:12 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:13 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:13 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:13 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:13 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:14 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:14 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:14 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:14 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java[0m
+2026.04.29 17:05:14 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:05:15 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:07:02 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:07:02 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:07:02 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:07:04 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:07:04 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:07:04 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:07:05 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:07:06 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:07:06 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:07:06 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:07:06 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:07:07 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:07:07 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:07:07 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:07:06 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java[0m
+2026.04.29 17:07:07 INFO  QDox parse error in file:///home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java (full report at: "/home/mwatroba/Studia_New/Java/.metals/.reports/metals-full/2026-04-29/r_qdox-error_17-01-07-103.md")[0m
+2026.04.29 17:07:06 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:07:07 WARN  Running javac-semanticdb failed for file:///home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Output:
+[0m
+2026.04.29 17:07:09 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:07:09 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:07:19 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:11:17 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:11:17 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:11:58 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:11:58 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:11:58 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:22 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:33 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:33 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:33 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:34 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:34 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:34 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:36 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:36 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:36 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:36 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:36 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:37 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:37 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:37 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:37 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:37 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:37 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:37 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:37 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:38 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:38 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:38 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java[0m
+2026.04.29 17:12:38 INFO  QDox parse error in file:///home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java (full report at: "/home/mwatroba/Studia_New/Java/.metals/.reports/metals-full/2026-04-29/r_qdox-error_17-01-07-103.md")[0m
+2026.04.29 17:12:38 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:38 WARN  Running javac-semanticdb failed for file:///home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Output:
+[0m
+2026.04.29 17:12:39 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:41 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:41 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:41 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+kwi 29, 2026 5:12:41 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1071
+2026.04.29 17:12:41 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:41 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:41 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:41 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:41 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:41 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:42 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:42 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java[0m
+2026.04.29 17:12:42 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:42 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:42 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:42 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:43 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:44 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:44 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:44 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:44 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:44 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:44 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:44 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:44 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:45 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:45 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:45 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:45 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:45 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:45 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:45 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:45 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:46 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:45 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:45 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:46 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:46 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:46 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:46 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:46 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:47 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:47 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java[0m
+2026.04.29 17:12:47 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:47 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:48 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:51 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:58 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java[0m
+2026.04.29 17:12:58 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:12:58 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+kwi 29, 2026 5:12:59 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleNotification
+WARNING: Notification threw an exception: {
+  "jsonrpc": "2.0",
+  "method": "metals/didFocusTextDocument",
+  "params": [
+    "class:/home/mwatroba/Studia_New/Java/rpnproject/target/test-classes/RpnCalculatorTest.class"
+  ]
+}
+java.nio.file.FileSystemNotFoundException: Provider "class" not installed
+	at java.base/java.nio.file.Path.of(Path.java:213)
+	at java.base/java.nio.file.Paths.get(Paths.java:98)
+	at scala.meta.internal.mtags.MtagsEnrichments$XtensionURIMtags.toAbsolutePath(MtagsEnrichments.scala:149)
+	at scala.meta.internal.mtags.MtagsEnrichments$XtensionStringMtags.toAbsolutePath(MtagsEnrichments.scala:209)
+	at scala.meta.internal.metals.MetalsEnrichments$XtensionString.toAbsolutePath(MetalsEnrichments.scala:787)
+	at scala.meta.internal.metals.MetalsEnrichments$XtensionString.toAbsolutePath(MetalsEnrichments.scala:784)
+	at scala.meta.internal.metals.WorkspaceLspService.didFocus(WorkspaceLspService.scala:808)
+	at scala.meta.metals.lsp.DelegatingScalaService.didFocus(DelegatingScalaService.scala:42)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.lambda$recursiveFindRpcMethods$0(GenericEndpoint.java:65)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.notify(GenericEndpoint.java:160)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleNotification(RemoteEndpoint.java:225)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:192)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:189)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:97)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2026.04.29 17:13:01 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:13:01 WARN  no build target for: /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java[0m
+2026.04.29 17:13:01 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:13:01 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
+2026.04.29 17:13:01 INFO  no build target found for /home/mwatroba/Studia_New/Java/rpnproject/src/test/java/RpnCalculatorTest.java. Using fallback presentation compiler.[0m
